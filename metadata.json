@@ -1,0 +1,8 @@
+{
+  "name": "PCSecure Cybersecurity & IT Consultancy",
+  "description": "High-fidelity technology consultancy portal for PCSecure, featuring interactive service modules, project case studies, cost budget calculators, and an AI-powered Cybersecurity Posture & Risk Assessor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
