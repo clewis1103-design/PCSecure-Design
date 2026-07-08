@@ -26,7 +26,7 @@ export default function ContactSection() {
 
     // Generate random reference code
     const rand = Math.floor(1000 + Math.random() * 9000);
-    setRefCode(`PCS-${rand}`);
+    setRefCode(`SMI-${rand}`);
     setSubmitted(true);
   };
 
@@ -41,10 +41,10 @@ export default function ContactSection() {
             <span className="tracking-widest uppercase">Secure Calendar Access</span>
           </div>
           <h2 className="font-display font-bold text-3xl sm:text-4xl text-brand-primary tracking-tight">
-            Schedule a Cyber Consultation
+            Schedule an Enterprise Consultation
           </h2>
           <p className="text-slate-600 text-sm leading-relaxed font-light">
-            Book a secure calendar appointment with our lead security architects. Or reach us directly via phone and email lines below.
+            Book a digital roadmap appointment with our lead systems engineers & search specialists. Or reach us directly via phone and email lines below.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ export default function ContactSection() {
               </div>
               <div>
                 <span className="text-slate-400 uppercase block text-[10px] font-bold">Assigned Lead:</span>
-                <span className="text-slate-700 font-bold">Senior Cyber Architect</span>
+                <span className="text-slate-700 font-bold">Senior Systems Architect</span>
               </div>
               <div>
                 <span className="text-slate-400 uppercase block text-[10px] font-bold">Selected Day:</span>
@@ -109,7 +109,7 @@ export default function ContactSection() {
               <div className="space-y-4">
                 <h3 className="font-display font-bold text-xl text-brand-primary">Direct Coordinates</h3>
                 <p className="text-slate-600 text-xs sm:text-sm font-light leading-relaxed">
-                  Have an active cyber emergency or need support immediately? Reach out directly via our verified lines. Our Threat Security Operations team is monitored continuously.
+                  Have an ambitious engineering roadmap or need search traffic growth immediately? Reach out directly via our verified lines. Our systems support desk is active and monitored.
                 </p>
               </div>
 
@@ -171,8 +171,8 @@ export default function ContactSection() {
                 </div>
                 <div className="space-y-1">
                   <div className="flex justify-between">
-                    <span>MDR Threat Response:</span>
-                    <span className="text-emerald-600 font-bold">24 / 7 / 365 Support</span>
+                    <span>Engineering Response:</span>
+                    <span className="text-emerald-600 font-bold">24 / 7 / 365 On-Call</span>
                   </div>
                   <div className="flex justify-between">
                     <span>Helpdesk Support:</span>
@@ -284,7 +284,7 @@ export default function ContactSection() {
                       <textarea
                         id="message-input"
                         rows={3}
-                        placeholder="Detail any security audits or infrastructure migrations you are planning..."
+                        placeholder="Detail any high-performance React codebases, organic SEO initiatives, or brand designs you are planning..."
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
                         className="w-full bg-white border border-slate-200 rounded-lg px-3.5 py-2 text-xs sm:text-sm text-slate-850 placeholder:text-slate-400 focus:outline-none focus:border-brand-secondary font-light pr-10"

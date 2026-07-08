@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ShieldCheck, Cpu, ArrowRight, ShieldAlert, Wifi, Monitor, Terminal } from "lucide-react";
+import { ShieldCheck, Cpu, ArrowRight, ShieldAlert, Wifi, Monitor, Terminal, CheckCircle2 } from "lucide-react";
 
 export default function Hero() {
   const [heroTab, setHeroTab] = useState<"design" | "terminal">("design");
@@ -12,10 +12,10 @@ export default function Hero() {
   };
 
   const statItems = [
-    { value: "45K+", label: "Secured Endpoints" },
-    { value: "100%", label: "SOC2/HIPAA Audits Passed" },
-    { value: "12 Sec", label: "Average Incident Alert Time" },
-    { value: "<15 Min", label: "Helpdesk Ticket SLA" }
+    { value: "+142%", label: "Avg Conversion Lift" },
+    { value: "100%", label: "Page 1 SEO Keywords" },
+    { value: "0ms", label: "Failover Down-Time" },
+    { value: "99/100", label: "Core Web Vitals Speed" }
   ];
 
   return (
@@ -35,30 +35,30 @@ export default function Hero() {
           {/* Badge */}
           <div className="inline-flex items-center space-x-2 bg-brand-secondary/10 border border-brand-secondary/20 px-3.5 py-1.5 rounded-full text-[11px] font-mono font-bold text-brand-secondary w-fit">
             <ShieldCheck className="h-4 w-4 text-brand-accent animate-pulse" />
-            <span className="tracking-widest uppercase">PCSecure Managed Intelligence Active</span>
+            <span className="tracking-widest uppercase">Elite Web Development, SEO & Cloud Infrastructure</span>
           </div>
 
           <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-6xl text-brand-primary tracking-tight leading-[1.1] text-balance">
-            Enterprise Cyber <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-secondary to-brand-accent">Shielding</span> & Digital Solutions
+            High-Performance <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-secondary to-brand-accent">Digital Platforms</span> & Enterprise Shielding
           </h1>
 
           <p className="text-slate-600 text-base sm:text-lg max-w-2xl leading-relaxed font-light">
-            We deliver bespoke website design, custom software development, high-performance SEO, and digital marketing campaigns, alongside enterprise-grade cybersecurity shielding and SLA-backed managed IT services.
+            We engineer websites that generate lead volume, organic search authority, and secure cloud uptime. Combining the conversion-driven SEO systems of Orbit Media, the high-performance React architectures of Webstacks, and the robust enterprise scaling of American Eagle.
           </p>
 
           <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-4">
             <button
               onClick={() => scrollToSection("assessor")}
-              className="group flex items-center justify-center space-x-2 bg-brand-secondary hover:bg-brand-primary text-white font-medium px-6 py-3.5 rounded-xl transition-all transform hover:-translate-y-0.5 shadow-md shadow-brand-secondary/25"
+              className="group flex items-center justify-center space-x-2 bg-brand-secondary hover:bg-brand-primary text-white font-medium px-6 py-3.5 rounded-xl transition-all transform hover:-translate-y-0.5 shadow-md shadow-brand-secondary/25 cursor-pointer"
             >
-              <span>AI Security Assessor</span>
+              <span>Launch Site & SEO Planner</span>
               <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </button>
             <button
               onClick={() => scrollToSection("services")}
-              className="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-medium px-6 py-3.5 rounded-xl transition-all flex items-center justify-center shadow-sm"
+              className="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-medium px-6 py-3.5 rounded-xl transition-all flex items-center justify-center shadow-sm cursor-pointer"
             >
-              Explore Solutions
+              Explore Services
             </button>
           </div>
 
@@ -160,48 +160,48 @@ export default function Hero() {
                       <span className="w-2.5 h-2.5 rounded-full bg-brand-accent/80" />
                       <span className="w-2.5 h-2.5 rounded-full bg-cyber-gold/80" />
                       <span className="w-2.5 h-2.5 rounded-full bg-cyber-green/80" />
-                      <span className="ml-2 text-slate-300">pcsecure_mdr_console.log</span>
+                      <span className="ml-2 text-slate-300">pcsecure_headless_builder.sh</span>
                     </div>
                     <div className="flex items-center space-x-1">
-                      <Wifi className="h-3 w-3 text-cyber-green" />
-                      <span className="text-cyber-green">LIVE FEED</span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                      <span className="text-emerald-400 font-bold uppercase tracking-widest text-[9px]">Build Success</span>
                     </div>
                   </div>
 
                   <div className="flex items-start justify-between text-slate-400">
-                    <span>[MDR-SESSION-START]</span>
-                    <span className="text-slate-500">2026-07-07</span>
+                    <span>[HEADLESS-DEPLOY-ACTIVE]</span>
+                    <span className="text-slate-500">Live Telemetry</span>
                   </div>
                   
                   <div className="flex items-center justify-between bg-white/5 p-2.5 rounded-xl border border-white/10 mt-2">
                     <div className="flex items-center space-x-2">
-                      <span className="w-2 h-2 rounded-full bg-cyber-green animate-ping" />
-                      <span className="text-slate-200 font-medium">SOC Security Core</span>
+                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+                      <span className="text-slate-200 font-medium">React 18 & Vite Frontend</span>
                     </div>
-                    <span className="text-cyber-green text-[10px] bg-cyber-green/10 px-2 py-0.5 rounded border border-cyber-green/20">OPERATIONAL</span>
+                    <span className="text-emerald-400 text-[10px] bg-emerald-400/10 px-2 py-0.5 rounded border border-emerald-400/20 uppercase font-bold tracking-widest">99/100 Speed</span>
                   </div>
 
                   <div className="p-3 bg-brand-navy border border-white/5 rounded-xl space-y-2 text-[11px] mt-2">
                     <div className="flex justify-between text-slate-300">
-                      <span>Endpoint Firewalls:</span>
-                      <span className="text-emerald-400">98.4% Shielded</span>
+                      <span>Serverless Edge CDN:</span>
+                      <span className="text-emerald-400 font-bold">100% Active</span>
                     </div>
                     <div className="flex justify-between text-slate-300">
-                      <span>Active Intrusion Blinks:</span>
-                      <span className="text-slate-400">0 Alerts Pending</span>
+                      <span>Google Crawl Optimization:</span>
+                      <span className="text-sky-400 font-semibold">JSON-LD Schemas Live</span>
                     </div>
                     <div className="flex justify-between text-slate-300">
-                      <span>Encryption Standard:</span>
-                      <span className="text-brand-accent font-semibold">AES-256 GCM</span>
+                      <span>Page Time-to-First-Byte:</span>
+                      <span className="text-brand-accent font-semibold">0.12 seconds</span>
                     </div>
                     <div className="w-full bg-white/5 rounded-full h-1 mt-1">
-                      <div className="bg-brand-secondary h-1 rounded-full w-[85%] animate-pulse" />
+                      <div className="bg-brand-secondary h-1 rounded-full w-[99%]" />
                     </div>
                   </div>
 
                   <div className="text-[10px] text-slate-400 space-y-1 mt-2">
-                    <p>&gt; sys_integrity_check --scan-all</p>
-                    <p className="text-emerald-400">&gt;&gt; OK: Database connections secure.</p>
+                    <p>&gt; run_lighthouse_audit --target=production</p>
+                    <p className="text-emerald-400">&gt;&gt; OK: Performance 99 | Accessibility 100 | Best Practices 100 | SEO 100.</p>
                   </div>
                 </div>
 
@@ -211,10 +211,10 @@ export default function Hero() {
                   className="mt-2 bg-gradient-to-r from-brand-secondary/20 to-transparent p-3 rounded-xl border border-brand-secondary/30 flex justify-between items-center cursor-pointer hover:border-brand-secondary/50 transition-colors"
                 >
                   <div>
-                    <h4 className="text-white text-xs font-semibold">Ready to assess your company?</h4>
-                    <p className="text-slate-300 text-[10px]">Generate custom report in 2 mins</p>
+                    <h4 className="text-white text-xs font-semibold">Ready to scale your search traffic?</h4>
+                    <p className="text-slate-300 text-[10px]">Create your custom growth plan in 2 mins</p>
                   </div>
-                  <ShieldAlert className="h-5 w-5 text-brand-accent animate-bounce" />
+                  <CheckCircle2 className="h-5 w-5 text-brand-accent animate-bounce" />
                 </div>
               </div>
             )}

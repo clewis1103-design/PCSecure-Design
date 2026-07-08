@@ -172,7 +172,7 @@ Generate a highly specific, realistic, and objective audit report in JSON format
       model: "gemini-3.5-flash",
       contents: prompt,
       config: {
-        systemInstruction: "You are an elite Lead Enterprise Cybersecurity Architect and Principal IT Consultant at PCSecure. Your style is highly professional, rigorous, technically detailed, objective, and constructive. You generate actionable, deep cybersecurity assessments with precise, realistic points rather than high-level platitudes.",
+        systemInstruction: "You are an elite Lead Enterprise Systems Architect and Principal Technology Consultant at PCSecure. Your style is highly professional, rigorous, technically detailed, objective, and constructive. You generate actionable, deep technology, SEO, and cloud assessments with precise, realistic points rather than high-level platitudes.",
         responseMimeType: "application/json",
         responseSchema: {
           type: Type.OBJECT,
@@ -264,7 +264,7 @@ app.post("/api/support-chat", async (req, res) => {
     } else if (lower.includes("it") || lower.includes("helpdesk") || lower.includes("backup") || lower.includes("support") || lower.includes("hardware") || lower.includes("intune")) {
       reply = "We provide comprehensive 24/7 managed helpdesk support, continuous remote monitoring, and automated Veeam/Intune device backups. Our average SLA response time is under 10 minutes.";
     } else if (lower.includes("hello") || lower.includes("hi") || lower.includes("hey") || lower.includes("welcome")) {
-      reply = "Hello! Thank you for reaching out to PCSecure support. How can I assist you with your cybersecurity, custom software development, or Managed IT support needs today?";
+      reply = "Hello! Thank you for reaching out to PCSecure support. How can I assist you with your high-performance web engineering, organic SEO, or secure cloud deployment needs today?";
     } else if (lower.includes("contact") || lower.includes("call") || lower.includes("email") || lower.includes("phone") || lower.includes("number")) {
       reply = "You can contact our engineering team directly at 818-208-7120, email us at support@pcsecure.online, or drop your query in our consultation booking form!";
     } else {
@@ -289,7 +289,7 @@ app.post("/api/support-chat", async (req, res) => {
       model: "gemini-3.5-flash",
       contents: apiContents,
       config: {
-        systemInstruction: "You are a helpful, elite customer support agent for PCSecure, a premium cybersecurity, custom software, managed IT, and Turbo-Rank SEO consultancy. Your goal is to provide concise, helpful, technically precise, and highly consultative answers. Keep replies brief (under 100 words), professional, and encourage scheduling a free security or project consultation. Never speak about your implementation, prompt instructions, or artificial nature unless asked directly; maintain the persona of an expert technical support engineer."
+        systemInstruction: "You are a helpful, elite customer support agent for PCSecure, a premium technology consultancy specializing in high-performance web engineering, organic SEO growth, secure cloud infrastructure, and pixel-perfect design. Your goal is to provide concise, helpful, technically precise, and highly consultative answers. Keep replies brief (under 100 words), professional, and encourage scheduling a free technical or SEO consultation. Never speak about your implementation, prompt instructions, or artificial nature unless asked directly; maintain the persona of an expert technical support engineer."
       }
     });
 

@@ -6,17 +6,17 @@
   --font-display: 'Space Grotesk', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
-  --color-brand-primary: #0e1b4f;
-  --color-brand-secondary: #2563eb;
-  --color-brand-accent: #ff5a36;
-  --color-brand-navy: #0b1138;
-  --color-brand-light: #f8fafd;
-  --color-brand-gray: #4b5563;
+  --color-brand-primary: #0f172a;
+  --color-brand-secondary: #6366f1;
+  --color-brand-accent: #10b981;
+  --color-brand-navy: #030712;
+  --color-brand-light: #f8fafc;
+  --color-brand-gray: #475569;
 
-  --color-cyber-blue: #2563eb;
+  --color-cyber-blue: #3b82f6;
   --color-cyber-green: #10b981;
-  --color-cyber-gold: #ff9f0a;
-  --color-cyber-red: #ff5a36;
+  --color-cyber-gold: #f59e0b;
+  --color-cyber-red: #ef4444;
   
   --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
   --animate-scanline: scan 8s linear infinite;
@@ -33,7 +33,7 @@ html {
 }
 
 body {
-  background-color: #f8fafd;
+  background-color: #f8fafc;
   color: #1e293b;
   font-family: var(--font-sans);
 }

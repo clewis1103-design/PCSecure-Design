@@ -125,9 +125,9 @@ export default function SecurityAssessor() {
       // Prepopulate contact message
       const textElement = document.getElementById("message-input") as HTMLTextAreaElement;
       if (textElement) {
-        textElement.value = `I recently ran PCSecure's AI Security Assessor for ${form.companyName}.
+        textElement.value = `I recently ran PCSecure's AI Technology Assessor for ${form.companyName}.
 We scored a ${result.riskScore}/100 with a '${result.riskLevel}' Risk Rating.
-We would like to book an immediate priority consultation call with your cybersecurity architects.`;
+We would like to book an immediate priority consultation call with your software architects.`;
         textElement.dispatchEvent(new Event('input', { bubbles: true }));
       }
     }
@@ -158,10 +158,10 @@ We would like to book an immediate priority consultation call with your cybersec
             <span className="tracking-widest uppercase text-[10px]">Strategic AI Diagnostic</span>
           </div>
           <h2 className="font-display font-bold text-3xl sm:text-4xl text-brand-primary tracking-tight">
-            AI Cybersecurity Risk Assessor
+            AI Technology & SEO Growth Assessor
           </h2>
           <p className="text-slate-600 text-sm leading-relaxed font-light">
-            Assess your corporate cyber risks instantly. Our custom-trained model computes your vulnerabilities against global standard framework definitions to output a prioritized tactical roadmap.
+            Assess your corporate technology and search exposure instantly. Our custom-trained model analyzes your current stack against elite models from Webstacks, Orbit Media, and American Eagle, providing an actionable roadmap.
           </p>
         </div>
 
@@ -501,7 +501,7 @@ We would like to book an immediate priority consultation call with your cybersec
                   <span className="text-slate-300">|</span>
                   <span className="font-mono text-[10px] text-slate-500 uppercase font-bold">{form.companyName}</span>
                 </div>
-                <h3 className="font-display font-bold text-xl text-brand-primary">PCSecure Architect Posture Opinion</h3>
+                <h3 className="font-display font-bold text-xl text-brand-primary">PCSecure Architect Architecture Opinion</h3>
                 <p className="text-slate-650 text-xs sm:text-sm leading-relaxed font-light">
                   {result.executiveSummary}
                 </p>
@@ -585,7 +585,7 @@ We would like to book an immediate priority consultation call with your cybersec
             <div className="bg-gradient-to-br from-brand-primary to-brand-navy border border-brand-primary/10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl text-white">
               <div className="space-y-2 text-center sm:text-left">
                 <h4 className="font-display font-bold text-lg text-white">Remediate Gaps with PCSecure</h4>
-                <p className="text-xs text-slate-300 leading-relaxed font-light max-w-md">Schedule a priority diagnostic call. Our veteran engineers can assist with implementing these roadmap steps and guaranteeing compliance logs.</p>
+                <p className="text-xs text-slate-300 leading-relaxed font-light max-w-md">Schedule a priority diagnostic call. Our veteran systems engineers can assist with implementing these roadmap steps and boosting your Core Web Vitals.</p>
               </div>
               <div className="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-3 w-full sm:w-auto">
                 <button

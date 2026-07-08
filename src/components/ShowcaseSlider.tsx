@@ -19,86 +19,86 @@ interface SlideItem {
 const SLIDES: SlideItem[] = [
   {
     id: "website-design",
-    category: "Website Design",
-    title: "Bespoke Branding & Interactive Web UI/UX",
-    description: "We craft custom brand aesthetics, responsive wireframes, and production-grade design systems in Figma built to maximize customer engagement.",
+    category: "Bespoke Web Design",
+    title: "Conversion-Focused Corporate Interfaces & Systems",
+    description: "We design websites specifically optimized to generate qualified leads and enterprise sales pipelines. Employing collaborative Figma design tokens, user journey testing, and high-fidelity clickable mockups.",
     imageUrl: "https://images.unsplash.com/photo-1541462608143-67571c6738dd?auto=format&fit=crop&w=1200&q=80",
     tag: "UI/UX & Brand Design",
     accentClass: "bg-brand-secondary/10 text-brand-secondary border-brand-secondary/20",
     borderClass: "border-brand-secondary/30",
     textAccent: "text-brand-secondary",
     stats: [
-      { label: "Mobile Conversion Boost", value: "+142%" },
-      { label: "Planned Custom Layouts", value: "8-30 Pages" },
-      { label: "Interactive Prototype", value: "Included" }
+      { label: "Pipeline Conversion Boost", value: "+142%" },
+      { label: "Custom Design Blueprints", value: "8-30 Pages" },
+      { label: "Interactive Prototype", value: "Figma-Ready" }
     ],
     bullets: [
-      "Custom vector assets and brand style guides",
-      "Pixel-perfect responsive Figma files",
-      "User testing flow and heatmap research"
+      "Pixel-perfect responsive screen templates",
+      "Unified B2B component kits and visual guides",
+      "Heatmap-researched navigation architectures"
     ]
   },
   {
     id: "web-development",
-    category: "Custom Web & App Development",
-    title: "High-Performance Single-Page Web Applications",
-    description: "Our engineered frontends utilize React 18, Vite, and Tailwind CSS. Clean structures provide instant load speeds and secure backend API connections.",
+    category: "Headless React Engineering",
+    title: "High-Performance Speed & Headless Tech Stacks",
+    description: "We code blazing fast frontends with React 18, Vite, and Tailwind. By decoupling backend content delivery from client presentation layers, we guarantee ultra-low latency.",
     imageUrl: "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=1200&q=80",
     tag: "Next-Gen Engineering",
     accentClass: "bg-brand-secondary/10 text-brand-secondary border-brand-secondary/20",
     borderClass: "border-brand-secondary/30",
     textAccent: "text-brand-secondary",
     stats: [
-      { label: "PageSpeed Performance Score", value: "99/100" },
+      { label: "Core Web Vitals Speed Score", value: "99/100" },
       { label: "React View Scalability", value: "Infinite" },
-      { label: "Edge Deployment & CDN", value: "Global" }
+      { label: "Global Edge CDN Delivery", value: "0ms Delay" }
     ],
     bullets: [
-      "Tailwind CSS rapid custom layout utilities",
-      "Robust state control via React hooks",
-      "Zero legacy overhead or slower code scripts"
+      "Modular components with strict TypeScript types",
+      "Clean, modern, highly performant React hooks",
+      "Optimized build assets with zero legacy weight"
     ]
   },
   {
     id: "seo-marketing",
-    category: "SEO & Digital Marketing",
-    title: "Rank Authority & Growth Acceleration Engine",
-    description: "Go beyond paid ads. We deliver in-depth keyword analysis, metadata schema injections, and conversion rate audits to double your organic clicks.",
+    category: "Organic SEO & Search Authority",
+    title: "Sustained Organic Search Domination & Competitor Gap Injections",
+    description: "We build high-trust ranking profiles with PageSpeed tuning, structured JSON-LD microdata, and persistent contextual guest-post placement on premium publications.",
     imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
     tag: "Search Authority",
     accentClass: "bg-emerald-50 text-emerald-600 border-emerald-200",
     borderClass: "border-emerald-300",
     textAccent: "text-emerald-600",
     stats: [
-      { label: "Organic Clicks Increase", value: "+210%" },
-      { label: "Optimized Keyword Target", value: "Up to 100" },
-      { label: "Acquisition Budget Saved", value: "42% Reduction" }
+      { label: "Organic Clicks Increase", value: "+324%" },
+      { label: "Target Focused Keywords", value: "Up to 100" },
+      { label: "Paid Acq. Ad Spend Saved", value: "48% Saved" }
     ],
     bullets: [
-      "Semantic HTML & structured JSON-LD schema",
-      "Comprehensive digital competitor gap analyses",
-      "High-authority article copywriting schedules"
+      "Rigorous competitor keyword gap analysis",
+      "Fully structured schema for rich snippet insertions",
+      "High-authority editorial guest post placements"
     ]
   },
   {
     id: "managed-it",
-    category: "SLA-Backed Managed IT Services",
-    title: "Always-On Cloud Architecture & Helpdesk Support",
-    description: "We establish automated cloud networks and provide rapid-response IT consultation with transparent SLAs to keep operations scaling.",
+    category: "Enterprise Cloud & Security",
+    title: "Zero-Trust Infrastructure & Managed IT Architectures",
+    description: "We design secure container networks, enforce hardware MFA access rules, and support your teams with guaranteed under-10-minute helpdesk SLAs.",
     imageUrl: "https://images.unsplash.com/photo-1551808525-51a94da548ce?auto=format&fit=crop&w=1200&q=80",
     tag: "Managed Cloud Architecture",
     accentClass: "bg-indigo-50 text-indigo-600 border-indigo-200",
     borderClass: "border-indigo-300",
     textAccent: "text-indigo-600",
     stats: [
-      { label: "Helpdesk SLA Guarantees", value: "<15 Min" },
-      { label: "Active Nodes Guarded", value: "45,000+" },
-      { label: "VPC Availability SLA", value: "99.9%" }
+      { label: "Priority Helpdesk Response SLA", value: "<10 Min" },
+      { label: "Active Endpoint Nodes", value: "50-500" },
+      { label: "VPC Availability SLA", value: "99.99%" }
     ],
     bullets: [
-      "SOC 2 Type II and HIPAA data compliance audits",
-      "High-availability multi-cloud backup configurations",
-      "Instant remote desktop incident diagnostics"
+      "SOC 2 compliance logs and HIPAA data controls",
+      "Immutable multi-region backup replication databases",
+      "Mobile Device Management (MDM) endpoint configurations"
     ]
   }
 ];
@@ -164,7 +164,7 @@ export default function ShowcaseSlider() {
               <span>Interactive Showcase</span>
             </div>
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-brand-primary tracking-tight">
-              Interactive Digital Studio Portfolio
+              PCSecure Semicolon-Style Studio Showcase
             </h2>
             <p className="text-slate-600 max-w-2xl text-sm leading-relaxed font-light">
               We merge pixel-perfect creative aesthetics with heavy-duty secure infrastructure. Toggle our live interactive showcase to see design layouts and technical results.

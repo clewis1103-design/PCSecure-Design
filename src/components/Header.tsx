@@ -13,11 +13,11 @@ export default function Header() {
     };
     window.addEventListener("scroll", handleScroll);
 
-    // Dynamic threat simulation for realistic tech portal vibe
+    // Dynamic metrics simulation for realistic digital performance & security vibe
     const levels = [
-      { status: "SECURE / ACTIVE MONITORING", color: "text-emerald-400" },
-      { status: "CVE-2026 ZERO-DAY ANALYZED & SHIELDED", color: "text-sky-400" },
-      { status: "LOCAL HOST SCAN DETECTED (BOTNET BLOCKED)", color: "text-amber-400" },
+      { status: "SYSTEMS ACTIVE / 99.99% SECURE ENTERPRISE CLOUD UPTIME", color: "text-emerald-400" },
+      { status: "CORE WEB VITALS OPTIMIZED: 99/100 PERFORMANCE INDEX", color: "text-sky-400" },
+      { status: "TURBO-RANK SEO ACTIVE: GUEST-POST BACKLINK OUTREACH CAMPAIGNS ONLINE", color: "text-brand-accent" },
     ];
     let idx = 0;
     const interval = setInterval(() => {
@@ -33,11 +33,12 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { label: "Our Services", href: "#services" },
+    { label: "Services", href: "#services" },
+    { label: "Studio Showcase", href: "#showcase-slider" },
     { label: "AI Risk Assessor", href: "#assessor" },
-    { label: "Case Studies", href: "#portfolio" },
+    { label: "Selected Work", href: "#portfolio" },
     { label: "Budget Planner", href: "#calculator" },
-    { label: "Consultation", href: "#contact" },
+    { label: "Let's Talk", href: "#contact" },
   ];
 
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -83,15 +84,15 @@ export default function Header() {
       >
         {/* Brand Logo */}
         <a href="#" className="flex items-center space-x-2.5 group">
-          <div className="bg-gradient-to-tr from-brand-primary to-brand-secondary p-2 rounded-xl shadow-md group-hover:scale-105 transition-transform">
-            <Shield className="h-5 w-5 text-white" />
+          <div className="bg-gradient-to-tr from-brand-primary to-brand-secondary px-3 py-1.5 rounded-xl shadow-md group-hover:rotate-12 transition-all duration-300 flex items-center justify-center">
+            <span className="font-mono text-white text-base font-extrabold leading-none">;</span>
           </div>
           <div className="flex flex-col">
             <span className="font-display font-bold text-lg sm:text-xl tracking-tight text-brand-primary flex items-center leading-none">
-              PC<span className="text-brand-secondary">Secure</span>
+              PC<span className="text-brand-secondary">Secure</span><span className="text-brand-accent font-mono font-bold">;</span>
             </span>
             <span className="text-[8px] font-mono tracking-widest text-slate-500 uppercase mt-0.5">
-              Cyber, Web Dev & IT Solutions
+              Enterprise Web, SEO & Security
             </span>
           </div>
         </a>
@@ -139,11 +140,11 @@ export default function Header() {
       >
         <div className="flex justify-between items-center mb-8">
           <div className="flex items-center space-x-2.5">
-            <div className="bg-brand-primary p-1.5 rounded-lg">
-              <Shield className="h-5 w-5 text-white" />
+            <div className="bg-brand-primary px-2 py-0.5 rounded-lg flex items-center justify-center">
+              <span className="font-mono text-white text-xs font-bold leading-none">;</span>
             </div>
             <span className="font-display font-bold text-lg text-brand-primary leading-none">
-              PC<span className="text-brand-secondary">Secure</span>
+              PC<span className="text-brand-secondary">Secure</span><span className="text-brand-accent font-mono">;</span>
             </span>
           </div>
           <button

@@ -10,10 +10,10 @@ interface ChatMessage {
 }
 
 const QUICK_PROMPTS = [
-  { text: "SOC2 Compliance Help", prompt: "How can PCSecure help our startup prepare for a SOC2 Audit?" },
-  { text: "Turbo-Rank SEO Suite", prompt: "Tell me more about your Turbo-Rank SEO services and Page 1 ranking guarantee." },
-  { text: "Managed IT SLA Speed", prompt: "What is your average response time for managed IT helpdesk issues?" },
-  { text: "Custom Project Quote", prompt: "I need a custom software and cybersecurity quote for my web application." }
+  { text: "Web Engineering Help", prompt: "How can PCSecure help our startup design and build high-performance React web clients?" },
+  { text: "Turbo-Rank SEO Suite", prompt: "Tell me more about PCSecure's Turbo-Rank SEO keyword ranking programs." },
+  { text: "Figma Brand Design", prompt: "How does your creative design sprint translate brand values into high-converting Figma assets?" },
+  { text: "Custom Project Quote", prompt: "I need a custom software development, brand design, and search growth quote." }
 ];
 
 export default function FloatingChat() {
@@ -22,7 +22,7 @@ export default function FloatingChat() {
     {
       id: "init",
       sender: "support",
-      text: "Hello! Welcome to PCSecure Support. I am your automated IT & Security Assistant. How can I help you secure, develop, or optimize your business assets today?",
+      text: "Hello! Welcome to PCSecure Support. I am your automated Technology & Growth Assistant. How can I help you engineer, design, or rank your business assets today?",
       timestamp: new Date()
     }
   ]);
@@ -221,7 +221,7 @@ export default function FloatingChat() {
                 type="text"
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
-                placeholder="Type your security or development query..."
+                placeholder="Type your engineering, SEO, or design query..."
                 className="flex-grow bg-slate-50 hover:bg-slate-100/50 focus:bg-white text-sm border border-slate-200 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-secondary focus:border-transparent transition-all"
               />
               <button

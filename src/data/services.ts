@@ -3,27 +3,27 @@ import { ServiceModule } from "../types";
 export const SERVICES_DATA: ServiceModule[] = [
   {
     id: "cybersecurity",
-    title: "Zero-Trust Security & Cyber Shield",
-    shortDescription: "End-to-end network, cloud, and endpoint security customized to protect enterprise integrity.",
+    title: "Zero-Trust Cybersecurity & Threat Mitigation",
+    shortDescription: "Complete enterprise shielding: hardware-enforced MFA access control, NGFW firewalls, continuous penetration tests, and vulnerability hardening.",
     iconName: "ShieldAlert",
-    threatLevelTitle: "Vulnerability Threat Index",
+    threatLevelTitle: "Computed Enterprise Threat Index",
     parameters: [
-      { label: "Active Network Endpoints", min: 5, max: 500, default: 50, unit: "nodes" },
+      { label: "Active Endpoint Nodes", min: 5, max: 500, default: 50, unit: "nodes" },
       { label: "Remote Workers Percentage", min: 0, max: 100, default: 40, unit: "%" },
-      { label: "Estimated Data Volume", min: 1, max: 100, default: 10, unit: "TB" },
+      { label: "Secured Enterprise Storage", min: 1, max: 100, default: 10, unit: "TB" },
     ],
     features: [
-      "24/7 Managed Detection and Response (MDR)",
-      "Next-Generation Firewall (NGFW) Configuration & Monitoring",
-      "Multi-Factor Authentication (MFA) & SSO Architecture",
-      "Periodic Penetration Testing & Threat Hunting",
-      "Ransomware Protection & Anti-Phishing Training"
+      "Hardware-enforced MFA (YubiKey) & Single Sign-On (SSO) gateways",
+      "Next-Generation Firewall (NGFW) configuration and active intrusion blockades",
+      "Proactive external and internal network penetration testing",
+      "24/7 Managed Detection & Response (MDR) log auditing",
+      "Employee phishing drills and security hygiene training"
     ]
   },
   {
     id: "cloud",
-    title: "Enterprise Cloud Modernization",
-    shortDescription: "Leverage scalable AWS, Google Cloud, and Azure architectures tailored to eliminate down-time.",
+    title: "High-Availability Cloud Engineering",
+    shortDescription: "Architect resilient AWS, Google Cloud, and Azure container networks with serverless scalability and zero failover down-time.",
     iconName: "Cloud",
     threatLevelTitle: "Cloud Scaling Efficiency Meter",
     parameters: [
@@ -32,106 +32,106 @@ export const SERVICES_DATA: ServiceModule[] = [
       { label: "Target Availability SLA", min: 99, max: 99.999, default: 99.9, unit: "%" },
     ],
     features: [
-      "Serverless & Microservices Containerization (Kubernetes)",
-      "Infrastructure as Code (IaC) using Terraform",
-      "Multi-region Redundancy & Active-Active Failover",
-      "Cloud Cost Optimization (FinOps Audit)",
-      "Secure API Gateways & Edge Routing (CDN)"
+      "Serverless container deployment using GKE (Kubernetes) & Cloud Run",
+      "Infrastructure as Code (IaC) automated deployments using Terraform",
+      "Active-Active multi-region database replication and continuous syncing",
+      "Rigorous FinOps cloud spend audit and cost minimization schedules",
+      "Secure global CDN edge routing and isolated private subnets"
     ]
   },
   {
     id: "website-design",
-    title: "Bespoke Website Design & Branding",
-    shortDescription: "Visual brand assets, high-converting interactive wireframes, and modern Figma design systems.",
+    title: "Conversion-Focused B2B Web Design",
+    shortDescription: "We design highly polished, standard-setting websites designed specifically to convert raw visitors into leads, pipelines, and revenue.",
     iconName: "Palette",
-    threatLevelTitle: "Design Delivery Assessment",
+    threatLevelTitle: "UX/UI Experience Grade",
     parameters: [
-      { label: "Planned Design Layouts", min: 3, max: 30, default: 8, unit: "pages" },
+      { label: "Planned Custom Layouts", min: 3, max: 30, default: 8, unit: "pages" },
       { label: "Layout & Theme Revisions", min: 2, max: 10, default: 5, unit: "cycles" },
       { label: "Vector Branding Assets", min: 4, max: 40, default: 12, unit: "graphics" },
     ],
     features: [
-      "Custom Figma UI/UX High-Fidelity Wireframes",
-      "Comprehensive Digital Brand Style Guidelines",
-      "Interactive Prototyping & Flow Mapping",
-      "Custom Illustrations & High-Resolution Asset Packs",
-      "Mobile-First Layout Optimizations"
+      "Interactive high-fidelity wireframes and click-through Figma prototypes",
+      "Deep visitor journey-mapping and lead generation structural reviews",
+      "Custom brand typography systems, color tokens, and asset guidebooks",
+      "Responsive, touch-optimized visual grid frameworks designed for mobile",
+      "Interactive component animations and smooth layout entrance transitions"
     ]
   },
   {
     id: "web-development",
-    title: "Custom Web & App Development",
-    shortDescription: "Production-ready frontends and backends built with React, Vite, Tailwind CSS, and Node.js.",
+    title: "Headless React & Custom Web Engineering",
+    shortDescription: "Fast frontends built with React 18, Vite, and Tailwind CSS. We develop lightweight, scalable headless architectures with zero legacy bloat.",
     iconName: "Code2",
-    threatLevelTitle: "Development Launch Schedule",
+    threatLevelTitle: "Technical Readiness Score",
     parameters: [
-      { label: "Functional Web Views", min: 2, max: 40, default: 12, unit: "views" },
+      { label: "Interactive Web Views", min: 2, max: 40, default: 12, unit: "views" },
       { label: "Third-Party API Integrations", min: 0, max: 10, default: 3, unit: "endpoints" },
       { label: "Core Security Testing", min: 5, max: 10, default: 8, unit: "score" },
     ],
     features: [
-      "Responsive React, Vite & Tailwind Development",
-      "Fast & Secured Backend API Engineering",
-      "Search Engine Friendly Server-Side Rendering",
-      "Continuous Integration & Automated Testing (CI/CD)",
-      "Secure Relational Database Design"
+      "Lightweight Single Page App (SPA) structures with instant client routing",
+      "Robust state control via React hooks and stable custom context managers",
+      "Search-engine-friendly server prerendering and optimized asset bundle sizes",
+      "Secure API proxy channels and strict Content Security Policies (CSP)",
+      "Continuous Integration and Automated Quality Deployment (CI/CD) pipelines"
     ]
   },
   {
     id: "seo-marketing",
-    title: "Turbo-Rank SEO & Organic Dominance",
-    shortDescription: "Rank on Page 1 of Google. We deliver elite keyword authority, on-page performance speed boosts, and premium guest-post link building.",
+    title: "Turbo-Rank SEO & Search Authority",
+    shortDescription: "Deploy our systematic search engine domination framework: local maps GBP auditing, on-page speed tuning, and high-DA guest-post placement.",
     iconName: "TrendingUp",
-    threatLevelTitle: "Rank Authority Calculator",
+    threatLevelTitle: "Organic Domination Lift Tracker",
     parameters: [
       { label: "Target Focused Keywords", min: 5, max: 100, default: 20, unit: "keywords" },
       { label: "Core Web Vitals PageSpeed", min: 70, max: 100, default: 92, unit: "score" },
       { label: "Premium Link Acquisitions", min: 2, max: 30, default: 8, unit: "contextual backlinks/mo" },
     ],
     features: [
-      "High-DA Guest Post Outreach & Contextual Backlink Placement",
-      "PageSpeed & Core Web Vitals Optimization (Minification & Lazy Loading)",
-      "Google Business Profile (GBP) & Local Map Pack Domination",
-      "Structured Schema Markup (JSON-LD) for Rich Snippet Injections",
-      "In-Depth Competitor Keyword Gap Discovery & SERP Hijacking Audits"
+      "White-hat guest-post outreach securing contextual backlinks on high-DA domains",
+      "Full Core Web Vitals speed tuning (asset minification & lazy image loading)",
+      "Google Business Profile (GBP) optimization for local map pack dominance",
+      "Structured microdata schema injection (JSON-LD) for rich snippet features",
+      "Competitor keyword gap audits and search engine results page (SERP) audits"
     ]
   },
   {
     id: "managed-it",
-    title: "SLA-Backed Managed IT Services",
-    shortDescription: "Your complete external IT department with fast turnaround guarantees and dedicated helpdesk support.",
+    title: "SLA-Backed Managed Support & Backups",
+    shortDescription: "Your complete external IT department with under 10-minute turnaround SLA guarantees and automated server backup verification.",
     iconName: "Cpu",
-    threatLevelTitle: "Operational Readiness Level",
+    threatLevelTitle: "Helpdesk SLA Rating",
     parameters: [
-      { label: "Total Team Users", min: 5, max: 300, default: 35, unit: "users" },
+      { label: "Supported Team Users", min: 5, max: 300, default: 35, unit: "users" },
       { label: "Guaranteed Response SLA", min: 15, max: 240, default: 60, unit: "minutes" },
       { label: "On-Site Support Days", min: 0, max: 5, default: 1, unit: "days/week" },
     ],
     features: [
-      "SLA-backed Tier-3 Technical Helpdesk Response",
-      "Automated MDM (Mobile Device Management) & OS Patching",
-      "Secure Virtual Private Networks (VPN) & Zero-Trust Access",
-      "Hardware Lifecycle Management & Procurement",
-      "Local & Cloud Automated Backup Verification"
+      "SLA-backed Tier-3 technical helpdesk available 24/7/365",
+      "Automated Mobile Device Management (MDM) with remote device patching",
+      "Continuous dual-location Veeam server backups with daily failover test runs",
+      "Hardware lifecycle audits, hardware procurement, and setup checklists",
+      "Secure corporate Virtual Private Network (VPN) setups for remote employees"
     ]
   },
   {
     id: "compliance",
-    title: "Compliance & Cyber-Risk Audit",
-    shortDescription: "Meet rigorous industry standards (SOC2, HIPAA, PCI-DSS, ISO27001) with fully automated auditing reports.",
+    title: "Compliance Governance & Auditing",
+    shortDescription: "Achieve and verify compliance with international regulations (SOC2, HIPAA, PCI-DSS, ISO27001) using rigorous automated readiness audits.",
     iconName: "FileCheck",
-    threatLevelTitle: "Compliance Readiness Assessment",
+    threatLevelTitle: "Compliance Readiness Grade",
     parameters: [
-      { label: "Industry Framework Rigor", min: 1, max: 10, default: 6, unit: "severity scale" },
+      { label: "Regulatory Framework Rigor", min: 1, max: 10, default: 6, unit: "severity scale" },
       { label: "Yearly Audit Frequency", min: 1, max: 4, default: 1, unit: "audits" },
       { label: "Average Employee Size", min: 10, max: 500, default: 75, unit: "staff" },
     ],
     features: [
-      "SOC2 Type II, HIPAA, ISO 27001 Preparedness Audit",
-      "GDPR & CCPA Data Privacy Mapping and Compliance",
-      "Risk Register Drafting & Threat Modeling Workshops",
-      "Vendor Security Assessments (Vendor Risk Management)",
-      "Detailed Executive Posture and Compliance Reports"
+      "SOC 2 Type II, HIPAA, and ISO 27001 compliance preparedness auditing",
+      "CCPA & GDPR continuous data privacy flow-mapping and audit records",
+      "Comprehensive corporate threat modeling workshops and risk registers",
+      "Rigorous vendor security assessment frameworks (vendor risk governance)",
+      "Detailed executive summary risk postures and boardroom-ready reports"
     ]
   }
 ];
