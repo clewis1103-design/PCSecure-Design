@@ -1,3 +1,4 @@
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import ShowcaseSlider from "./components/ShowcaseSlider";
@@ -44,6 +45,9 @@ export default function App() {
 
       {/* Floating Interactive Chat Bubble Support Agent Widget */}
       <FloatingChat />
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </div>
   );
 }
